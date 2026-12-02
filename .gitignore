@@ -1,0 +1,7 @@
+.env 
+config/* 
+!config/.gitkeep 
+.vscode/ 
+.idea/ 
+*.log 
+Thumbs.db
